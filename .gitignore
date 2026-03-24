@@ -1,0 +1,10 @@
+# folders
+data/
+logs/
+
+# macOS
+.DS_Store
+
+# env file
+.env
+
